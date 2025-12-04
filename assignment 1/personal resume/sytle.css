@@ -1,0 +1,38 @@
+h1{
+    background-color: rgb(196, 222, 247);
+}
+p{
+    background-color: rgb(224, 247, 246);
+}
+table{
+    border: 2px solid black;
+}
+td{
+    border: 2px solid black;
+}
+th{
+    border: 2px solid black;
+}
+table{
+    background-color: rgb(225, 250, 242);
+}
+caption{
+    background-color: rgb(225, 250, 242)
+    ;
+}
+p1{
+    background-color: rgb(224, 247, 246);
+}
+p2{
+    background-color: rgb(224, 247, 246);
+}
+ol{
+    background-color: rgb(224, 247, 246);
+}
+ul{
+    background-color: rgb(224, 247, 246);
+}
+
+h3{
+    background-color: rgb(232, 241, 249);
+}

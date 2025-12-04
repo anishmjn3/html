@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+ul,ol 
+{
+margin-left: 20px;
+margin-top: 10px;
+}
+li
+{
+    margin-bottom: 8px;
+}
+dt 
+{
+    font-weight: bold;
+    margin-top: 15px;
+    color:darkblue;
+}
+dd 
+{
+    margin-left: 20px;
+    margin-bottom: 5px;
+}
+label
+{
+    font-weight: bold;
+    display:block;
+    margin-top: 10px;
+}
